@@ -1,6 +1,7 @@
 ![Banner](https://github.com/Amsterdamion/The-Old-Kingdom/blob/main/TOK_Logo.png)
 <div align="center">
     <a href="https://www.nexusmods.com/skyrimspecialedition/mods/165653">Nexus</a> |
+    <a href="https://loadorderlibrary.com/lists/the-old-kingdom">Load Order Library</a> |
     <a href="https://discord.com/invite/r4YnyqGBBA">Discord</a>
 </div>
 <p align="center">Welcome to The Old Kingdom! Please read this README in its entirety before playing the list.</p>
@@ -34,8 +35,8 @@ Welcome! This is my first modlist and is still in beta, thank you for testing it
 
 - Semi-Deleveled, dangerous exploration – Encounter Zones Unlocked, Dungeons – Revisited, and creature overhauls make the world hostile regardless of player level.
 
-## Why play this versus Numidium?
-The main diversion is in gameplay design here. The Old Kingdom utilizes a basis of Nirn's Chosen to bring back the class system of previous Elder Scrolls titles along with Start Me Up to provide enough points to put one into most of your starting skills. The idea is to introduce more potent player choice in the character you build and life you choose to lead in the Old Kingdom. Here, life is harsh, death is swift. The perks you pick will make you stronger, but will also have consequences as well. You must live off the land, utilizing Campfire to improve your skills at survival. The farthest reaches of Northern Skyrim are treacherous frigid planes of snow and ice, ensure you are prepared for the environment to be as great a foe as the bandits hiding around the next dark corner. Experience is gained by what you do, not how you do it. Your skills will progress as you utilize your natural talents, but the only way to level up is by accomplishing tasks, exploring, reading, fighting, or training. Experience is earned in The Old Kingdom. Nothing will be handed to you, and you will be all the more rewarded for your efforts. Make no mistake dear Adventurer, you will die, and Skyrim's dark heart will eventually claim your soul. It is how you face your death that determines the hero you have become. Please reference the Old Kingdom Gameplay Guide for a full breakdown of features and tutorials.
+## TOK versus Numidium
+The main difference is in gameplay design. TOK uses a basis of Nirn's Chosen to bring back the class system of previous Elder Scrolls titles along with Start Me Up to provide enough points to put one into most of your starting skills. The idea is to introduce more potent player choice in the character you build and life you choose to lead in the Old Kingdom. Here, life is harsh, death is swift. The perks you pick will make you stronger, but will also have consequences as well. You must live off the land, utilizing Campfire to improve your skills at survival. The farthest reaches of Northern Skyrim are treacherous frigid planes of snow and ice, ensure you are prepared for the environment to be as great a foe as the bandits hiding around the next dark corner. Experience is gained by what you do, not how you do it. Your skills will progress as you utilize your natural talents, but the only way to level up is by accomplishing tasks, exploring, reading, fighting, or training. Experience is earned in The Old Kingdom. Nothing will be handed to you, and you will be all the more rewarded for your efforts. Make no mistake dear Adventurer, you will die, and Skyrim's dark heart will eventually claim your soul. It is how you face your death that determines the hero you have become. Please reference the Old Kingdom Gameplay Guide for a full breakdown of features and tutorials.
 
 ## Installation
 ### Requirements
