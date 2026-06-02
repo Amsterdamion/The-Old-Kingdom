@@ -60,12 +60,14 @@ These requirements assume that you aren't using [CS Upscaling](https://www.nexus
 - Do a full reinstall of Skyrim anywhere other than Program Files, but **DO NOT** verify the files in Steam
 - Turn off [automated updates for Skyrim in Steam](https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C#disable)
 - Run your-newly reinstalled Skyrim once through Steam and download all the AE DLC when it prompts you; do not tab-out during this process
-### Wabbajack
+
+<!--### Wabbajack
 - Download [Wabbajack](https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe) and extract it somewhere that's not a Windows-protected directory (i.e. Downloads, Documents, or Program Files)
 - Run Wabbajack.exe
 - Tick "show non featured lists"
 - Search for The Old Kingdom and click on it
 - Press install
+-->
 
 ### Post-installation
 - Enter the folder where you installed the list and run ModOrganizer2.exe
