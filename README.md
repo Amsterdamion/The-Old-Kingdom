@@ -12,7 +12,7 @@
 > Do not go gentle into that good night.<br>Rage, rage against the dying of the light.<br><br>– Dylan Thomas, "Do Not Go Gentle into That Good Night"
 
 ## Welcome to the Old Kingdom Adventurer, we are glad you are here with us. 
-Welcome! This is my first modlist and is still in beta, thank you for testing it and being part of our journey into the darkest reaches of Tamriel. As you can guess, this is very different than ElderTeej in design, aesthetic, and philosphy. This list was in development alongside Numidium and has become its successor now that it has been archived. Containing such mods as Campfire, Andrealletius' Jobs Overhaul (AJO), and Settlement Builder.
+Welcome! This is my first modlist and is still in beta, thank you for testing it and being part of our journey into the darkest reaches of Tamriel. As you can guess, this is very different than ElderTeej in design, aesthetic, and philosophy. This list was in development alongside Numidium and has become its successor now that it has been archived. Containing such mods as Campfire, Andrealletius' Jobs Overhaul (AJO), and Settlement Builder.
 
 ## Features
 
